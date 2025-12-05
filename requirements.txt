@@ -1,0 +1,8 @@
+streamlit
+pandas
+python-dotenv
+langchain-experimental
+langchain-google-genai
+PyPDF2
+matplotlib
+tabulate

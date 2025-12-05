@@ -1,0 +1,9 @@
+Student_ID,Name,Subject,Marks,Attendance_Percentage
+101,Alice,Math,85,90
+102,Bob,Math,42,75
+103,Charlie,Math,95,98
+101,Alice,Science,78,90
+102,Bob,Science,35,70
+103,Charlie,Science,88,95
+104,David,Math,60,82
+104,David,Science,55,80
